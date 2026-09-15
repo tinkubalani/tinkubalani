@@ -6,10 +6,16 @@
 
 I build scalable, production-grade web applications end-to-end — from React frontends and Chrome Extensions to Node.js/Express APIs and PostgreSQL-backed systems — and use AI-assisted engineering workflows to ship faster without cutting corners.
 
-📍 Ahmedabad, India  |  🌐 Open to Remote Full-Stack / Backend / AI-Assisted Engineering roles
+📍 Ahmedabad, India  |  🌐 Open to Remote Full-Stack / Backend / AI-Assisted Engineering roles
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/tinku-balani/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat\&logo=gmail\&logoColor=white)](mailto:balanitinku@gmail.com)
+
+<a href="https://www.credly.com/badges/66fa05eb-d6bb-45ce-b3cd-84b6ede168b1">
+  <img src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/linkedin_thumb_blob" alt="Claude Certified Architect - Foundations" width="140"/>
+</a>
+
+**🏅 Claude Certified Architect – Foundations** · issued by Anthropic
 
 </div>
 
@@ -138,9 +144,25 @@ I use **Claude and Claude Code** as core parts of my engineering workflow — no
 
 ### AI Learning & Certifications
 
+<table>
+<tr>
+<td width="120">
+<a href="https://www.credly.com/badges/66fa05eb-d6bb-45ce-b3cd-84b6ede168b1">
+<img src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/linkedin_thumb_blob" alt="Claude Certified Architect - Foundations" width="100"/>
+</a>
+</td>
+<td valign="middle">
+
+**[Claude Certified Architect – Foundations](https://www.credly.com/badges/66fa05eb-d6bb-45ce-b3cd-84b6ede168b1)** *(Anthropic, via Credly)*
+Solution-architect credential for designing and building production-grade applications with Claude — covering Claude Code, the Claude Agent SDK, the Claude API, and MCP.
+
+</td>
+</tr>
+</table>
+
 **Anthropic**
 
-[Claude 101](https://verify.skilljar.com/c/56mjhc752xbg) · [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/q9v4u7afendv) · [Building with the Claude API](https://verify.skilljar.com/c/4v9c7h3xh2x4) · [Claude with Amazon Bedrock](https://verify.skilljar.com/c/h4mr2pobsa53) · [Introduction to Model Context Protocol](https://verify.skilljar.com/c/kjmdbhpx7ozr)
+[Claude 101](https://verify.skilljar.com/c/56mjhc752xbg) · [AI Fluency: Framework & Foundations](https://verify.skilljar.com/c/q9v4u7afendv) · [Building with the Claude API](https://verify.skilljar.com/c/4v9c7h3xh2x4) · [Claude with Amazon Bedrock](https://verify.skilljar.com/c/h4mr2pobsa53) · [Claude on Google Cloud](http://verify.skilljar.com/c/9avzveqn3eae) · [Introduction to Model Context Protocol](https://verify.skilljar.com/c/kjmdbhpx7ozr)
 
 I'm positioning toward roles where **AI-assisted engineering is a core, expected engineering skill — not a novelty.**
 
